@@ -1,4 +1,4 @@
-## Hi there 👋
+## REGITA PUTRI
 
 <!--
 **regitaputri90/regitaputri90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
